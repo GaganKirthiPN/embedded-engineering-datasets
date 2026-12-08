@@ -1,0 +1,24 @@
+﻿# Dataset Card: [Dataset name]
+
+- Dataset ID:
+- Version:
+- Status: Planned / Synthetic / Collected / Processed / Published
+- Owner/maintainer:
+- Created/updated:
+- Source and collection method:
+- Licence and attribution:
+- Intended use:
+- Out-of-scope uses:
+- Synthetic or measured:
+- Hardware/sensor/device:
+- Firmware/software version:
+- Sampling rate:
+- Timezone and timestamp format:
+- Units:
+- Label definitions:
+- Missing-value convention:
+- Quality checks performed:
+- Preprocessing and lineage:
+- Privacy/confidentiality review:
+- Known biases and limitations:
+- Related code/experiment:

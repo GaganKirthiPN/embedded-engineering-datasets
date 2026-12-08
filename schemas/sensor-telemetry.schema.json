@@ -1,0 +1,24 @@
+﻿{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Sensor Telemetry Record",
+  "type": "object",
+  "required": [
+    "timestamp_utc",
+    "device_id",
+    "temperature_c",
+    "vibration_rms_g",
+    "current_a",
+    "voltage_v",
+    "status"
+  ],
+  "properties": {
+    "timestamp_utc": { "type": "string", "format": "date-time" },
+    "device_id": { "type": "string", "minLength": 1 },
+    "temperature_c": { "type": "number" },
+    "vibration_rms_g": { "type": "number", "minimum": 0 },
+    "current_a": { "type": "number", "minimum": 0 },
+    "voltage_v": { "type": "number", "minimum": 0 },
+    "status": { "type": "string", "enum": ["normal", "warning", "fault"] }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,27 @@
+﻿dataset_id: synthetic-sensor-telemetry
+version: 1.0.0
+status: synthetic
+source: generated example included in this repository
+measured_hardware_data: false
+created_for:
+  - CSV parsing exercises
+  - data validation demonstrations
+  - dashboard prototyping
+  - introductory time-series analysis
+timestamp:
+  column: timestamp_utc
+  format: ISO-8601
+  timezone: UTC
+sampling_interval: 1 minute
+columns:
+  - timestamp_utc
+  - device_id
+  - temperature_c
+  - vibration_rms_g
+  - current_a
+  - voltage_v
+  - status
+limitations:
+  - small illustrative sample
+  - values are not calibrated or physically validated
+  - not suitable for safety decisions or production model training
